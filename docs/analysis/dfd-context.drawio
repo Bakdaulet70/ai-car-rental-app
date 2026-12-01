@@ -1,0 +1,120 @@
+<mxfile host="65bd71144e">
+    <diagram id="HXSfV4qClj7IPGU1fs9O" name="Page-1">
+        <mxGraphModel dx="1069" dy="628" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="2AhFoB0v30AG9lMlECYd-0"/>
+                <mxCell id="2AhFoB0v30AG9lMlECYd-1" parent="2AhFoB0v30AG9lMlECYd-0"/>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-11" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" source="02uxQY4clWxUjo7iGWbI-1" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="02uxQY4clWxUjo7iGWbI-4" value="&#xa;Тексеруге арналған куәлік деректері&#xa;&#xa;">
+                    <mxGeometry relative="1" x="0.8416" y="4" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-15" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" style="edgeStyle=none;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;fontSize=10;entryX=0.358;entryY=1.011;entryDx=0;entryDy=0;entryPerimeter=0;" target="02uxQY4clWxUjo7iGWbI-5" value="&#xa;Автокөліктер тізімі және операция нәтижесі&#xa;&#xa;">
+                    <mxGeometry relative="1" x="0.4483" y="-22" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="530" y="540"/>
+                            <mxPoint x="550" y="540"/>
+                            <mxPoint x="602.96" y="540"/>
+                        </Array>
+                        <mxPoint x="369.99815280171316" y="310.00494936611665" as="sourcePoint"/>
+                        <mxPoint x="550" y="455" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-17" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" source="02uxQY4clWxUjo7iGWbI-1" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="02uxQY4clWxUjo7iGWbI-3" value="&#xa;Төлем сұрауы&#xa;&#xa;">
+                    <mxGeometry relative="1" x="0.7242" y="-8" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="60" y="440"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-25" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" source="02uxQY4clWxUjo7iGWbI-1" style="edgeStyle=none;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="02uxQY4clWxUjo7iGWbI-2" value="&#xa;Броньдау нәтижесі туралы хабарлама&#xa;&#xa;">
+                    <mxGeometry relative="1" x="-0.1571" y="-6" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="460" y="110"/>
+                            <mxPoint x="680" y="120"/>
+                        </Array>
+                        <mxPoint x="660" y="110.67" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-26" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" source="02uxQY4clWxUjo7iGWbI-1" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="02uxQY4clWxUjo7iGWbI-2" value="&#xa;Ұсынылған автокөліктер тізімі&#xa;&#xa;">
+                    <mxGeometry relative="1" x="-0.1148" y="-10" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="510" y="70"/>
+                            <mxPoint x="740" y="70"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-1" parent="2AhFoB0v30AG9lMlECYd-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="0 Автокөлікті жалға алу және броньдау жүйесі" vertex="1">
+                    <mxGeometry height="280" width="340" x="100" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-2" parent="2AhFoB0v30AG9lMlECYd-1" style="whiteSpace=wrap;html=1;" value="Клиент" vertex="1">
+                    <mxGeometry height="60" width="120" x="650" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-18" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" source="02uxQY4clWxUjo7iGWbI-3" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="02uxQY4clWxUjo7iGWbI-1" value="&#xa;Төлем нәтижесі&#xa;&#xa;">
+                    <mxGeometry relative="1" x="0.4264" y="5" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="140" y="330"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-3" parent="2AhFoB0v30AG9lMlECYd-1" style="whiteSpace=wrap;html=1;" value="Төлем жүйесі" vertex="1">
+                    <mxGeometry height="60" width="120" x="50" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-4" parent="2AhFoB0v30AG9lMlECYd-1" style="whiteSpace=wrap;html=1;" value="Менеджер" vertex="1">
+                    <mxGeometry height="60" width="120" x="310" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-14" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" source="02uxQY4clWxUjo7iGWbI-5" style="edgeStyle=none;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" target="02uxQY4clWxUjo7iGWbI-1" value="&#xa;Автокөлік деректері (қосу, өзгерту, өшіру)&#xa;&#xa;">
+                    <mxGeometry relative="1" x="-0.3938" y="-20" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="630" y="450"/>
+                            <mxPoint x="630" y="430"/>
+                            <mxPoint x="630" y="390"/>
+                            <mxPoint x="510" y="390"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-5" parent="2AhFoB0v30AG9lMlECYd-1" style="whiteSpace=wrap;html=1;" value="Әкімші" vertex="1">
+                    <mxGeometry height="60" width="120" x="560" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-6" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" source="02uxQY4clWxUjo7iGWbI-2" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.983;entryY=0.577;entryDx=0;entryDy=0;entryPerimeter=0;" target="02uxQY4clWxUjo7iGWbI-1" value="Тіркеу және куәлік деректері">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-8" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" source="02uxQY4clWxUjo7iGWbI-2" style="edgeStyle=none;html=1;entryX=0.974;entryY=0.349;entryDx=0;entryDy=0;entryPerimeter=0;" target="02uxQY4clWxUjo7iGWbI-1" value="&#xa;Іздеу параметрлері (орын, уақыт)&#xa;&#xa;">
+                    <mxGeometry relative="1" x="0.1077" y="12" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="637.72" y="167.72"/>
+                            <mxPoint x="550" y="167.72"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-9" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" style="edgeStyle=none;html=1;entryX=0.934;entryY=0.745;entryDx=0;entryDy=0;entryPerimeter=0;" target="02uxQY4clWxUjo7iGWbI-1" value="&#xa;Таңдалған автокөлік және төлем деректері&#xa;&#xa;">
+                    <mxGeometry relative="1" x="-0.0669" y="1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="560" y="290"/>
+                        </Array>
+                        <mxPoint x="661.96" y="260.00280434494624" as="sourcePoint"/>
+                        <mxPoint x="419.99999999999994" y="299.00999999999993" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="02uxQY4clWxUjo7iGWbI-13" edge="1" parent="2AhFoB0v30AG9lMlECYd-1" style="edgeStyle=none;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.37;entryY=0.993;entryDx=0;entryDy=0;entryPerimeter=0;" value="&#xa;Куәлікті растау шешімі&#xa;&#xa;">
+                    <mxGeometry relative="1" x="0.5331" y="-4" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="225.8" y="460"/>
+                        </Array>
+                        <mxPoint x="310" y="460" as="sourcePoint"/>
+                        <mxPoint x="225.79999999999995" y="343.03999999999996" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

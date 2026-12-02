@@ -23,3 +23,18 @@
 ## Құжаттама
 - [Activity: автокөлікті броньдау](docs/analysis/activity-book-car.png)
 - [Sequence: автокөлікті броньдау](docs/analysis/sequence-book-car.png)
+
+- [DFD: контекстік диаграмма](docs/analysis/dfd-context.png)
+- [DFD: 0-деңгей](docs/analysis/dfd-level0.png)
+- [DFD: 1-деңгей (2.0 Автокөлікті броньдау)](docs/analysis/dfd-level1.png)
+- [ERD: деректер қорының диаграммасы](docs/database/erd.png)
+- [SQL: кестелер, тестілік деректер және сұраныстар](docs/database/schema.sql)
+- [SQL сұраныстарының нәтижесі](docs/database/query-results.png)
+
+### DFD қоймалары және деректер қорының кестелері
+| DFD қоймасы | Кесте (ERD және schema.sql) |
+|---|---|
+| D1 Клиенттер | clients |
+| D2 Автокөліктер | cars |
+| D3 Броньдар | bookings |
+| D4 Төлемдер | payments |

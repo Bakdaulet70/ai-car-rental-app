@@ -113,17 +113,17 @@ INSERT INTO clients (full_name, phone, email, license_number, license_expiry, li
     ('Yerzhan Tulegenov','+77011234505', 'yerzhan.t@mail.kz',  'KZ100200305', '2032-07-07', 'pending',  NULL);
 
 INSERT INTO cars (brand, model, plate_number, price_per_hour, location, status, added_by) VALUES
-    ('Toyota',    'Camry',    '123ABC02', 2500.00, 'Almaty, Dostyk Ave',       'available',   2),
-    ('Hyundai',   'Elantra',  '456DEF02', 2000.00, 'Almaty, Abay Ave',         'available',   2),
-    ('Kia',       'K5',       '789GHI02', 2200.00, 'Almaty, Al-Farabi Ave',    'available',   2),
-    ('Chevrolet', 'Cobalt',   '321JKL02', 1500.00, 'Almaty, Raiymbek Ave',     'available',   2),
-    ('Skoda',     'Octavia',  '654MNO02', 1800.00, 'Almaty, Seifullin Ave',    'maintenance', 2);
+    ('Toyota',    'Camry',    '123ABC02', 2500.00, 'Алматы, Достық даңғылы',    'available',   2),
+    ('Hyundai',   'Elantra',  '456DEF02', 2000.00, 'Алматы, Абай даңғылы',      'available',   2),
+    ('Kia',       'K5',       '789GHI02', 2200.00, 'Алматы, Әл-Фараби даңғылы', 'available',   2),
+    ('Chevrolet', 'Cobalt',   '321JKL02', 1500.00, 'Алматы, Райымбек даңғылы',  'available',   2),
+    ('Skoda',     'Octavia',  '654MNO02', 1800.00, 'Алматы, Сейфуллин даңғылы', 'maintenance', 2);
 
 INSERT INTO car_features (name) VALUES
-    ('Automatic transmission'),
-    ('GPS navigation'),
-    ('Child seat'),
-    ('Air conditioning'),
+    ('Автоматты қорап'),
+    ('GPS навигация'),
+    ('Балалар орындығы'),
+    ('Кондиционер'),
     ('Bluetooth');
 
 INSERT INTO car_feature_links (car_id, feature_id) VALUES
